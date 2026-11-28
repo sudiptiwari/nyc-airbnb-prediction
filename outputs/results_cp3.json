@@ -1,0 +1,282 @@
+{
+ "n_raw": 30259,
+ "n_cols": 90,
+ "n_priced": 21515,
+ "pct_priced": 71.1,
+ "n_model": 21500,
+ "n_low": 3,
+ "n_high": 12,
+ "n_pred": 31,
+ "untuned": {
+  "OLS": 0.4488,
+  "Lasso": 0.4498,
+  "GAM": 0.4106,
+  "Random forest": 0.4144,
+  "Gradient boosting": 0.3929
+ },
+ "untuned_sd": {
+  "OLS": 0.0222,
+  "Lasso": 0.0211,
+  "GAM": 0.0227,
+  "Random forest": 0.0276,
+  "Gradient boosting": 0.024
+ },
+ "core_wins": {
+  "OLS": 5,
+  "Lasso": 5,
+  "GAM": 5,
+  "Random forest": 5
+ },
+ "gbm_cfg": {
+  "learning_rate": 0.03,
+  "max_depth": 5,
+  "min_samples_leaf": 20,
+  "subsample": 0.7,
+  "max_features": 0.3,
+  "n_estimators": 900
+ },
+ "gbm_best_val": 0.384,
+ "gbm_chosen_val": 0.384,
+ "gbm_cp2cfg_val": 0.3891,
+ "gbm_search_n": 16,
+ "depth_curves": {
+  "2": {
+   "best_val": 0.4008,
+   "best_n": 900,
+   "train_at_best": 0.3666,
+   "train_end": 0.3666,
+   "val_end": 0.4008
+  },
+  "4": {
+   "best_val": 0.386,
+   "best_n": 900,
+   "train_at_best": 0.3093,
+   "train_end": 0.3093,
+   "val_end": 0.386
+  },
+  "6": {
+   "best_val": 0.3841,
+   "best_n": 827,
+   "train_at_best": 0.259,
+   "train_end": 0.2538,
+   "val_end": 0.3841
+  }
+ },
+ "feat": {
+  "All 31": 0.384,
+  "No host": 0.3869,
+  "No reviews": 0.3983,
+  "No host or reviews": 0.4005,
+  "No availability and policy": 0.4597
+ },
+ "final_inputs": 31,
+ "keep_small": false,
+ "final": {
+  "OLS": {
+   "val_rmse_log": 0.4488,
+   "val_sd": 0.0222,
+   "train_rmse_log": 0.4405,
+   "val_r2": 0.7131,
+   "val_mae": 106.62,
+   "val_rmse_usd": 423.0,
+   "val_mdape": 23.92
+  },
+  "Lasso": {
+   "val_rmse_log": 0.4498,
+   "val_sd": 0.0211,
+   "train_rmse_log": 0.4426,
+   "val_r2": 0.7119,
+   "val_mae": 106.12,
+   "val_rmse_usd": 390.61,
+   "val_mdape": 23.8
+  },
+  "GAM": {
+   "val_rmse_log": 0.4106,
+   "val_sd": 0.0227,
+   "train_rmse_log": 0.3948,
+   "val_r2": 0.7599,
+   "val_mae": 97.81,
+   "val_rmse_usd": 325.89,
+   "val_mdape": 22.69
+  },
+  "Random forest": {
+   "val_rmse_log": 0.4023,
+   "val_sd": 0.0293,
+   "train_rmse_log": 0.1269,
+   "val_r2": 0.7689,
+   "val_mae": 92.98,
+   "val_rmse_usd": 321.24,
+   "val_mdape": 21.45
+  },
+  "Gradient boosting": {
+   "val_rmse_log": 0.384,
+   "val_sd": 0.0238,
+   "train_rmse_log": 0.2814,
+   "val_r2": 0.7898,
+   "val_mae": 90.53,
+   "val_rmse_usd": 311.6,
+   "val_mdape": 20.84
+  }
+ },
+ "lasso_alphas": [
+  0.00046,
+  0.00235,
+  0.00471,
+  0.00164,
+  0.00046
+ ],
+ "rf_cfg": [
+  1,
+  0.25
+ ],
+ "gam_cfg": [
+  6,
+  1
+ ],
+ "rf_val_grid": {
+  "1|0.15": 0.4095,
+  "1|0.25": 0.4025,
+  "1|0.4": 0.4032,
+  "1|0.6": 0.4055,
+  "1|1.0": 0.4157,
+  "3|0.15": 0.4145,
+  "3|0.25": 0.406,
+  "3|0.4": 0.4044,
+  "3|0.6": 0.4076,
+  "3|1.0": 0.4147,
+  "5|0.15": 0.4179,
+  "5|0.25": 0.4085,
+  "5|0.4": 0.4073,
+  "5|0.6": 0.41,
+  "5|1.0": 0.4175,
+  "10|0.15": 0.4259,
+  "10|0.25": 0.4156,
+  "10|0.4": 0.4145,
+  "10|0.6": 0.4164,
+  "10|1.0": 0.4248
+ },
+ "gam_val_grid": {
+  "4|0.01": 0.4132,
+  "4|0.1": 0.4134,
+  "4|1": 0.4139,
+  "4|10": 0.4189,
+  "4|100": 0.4411,
+  "4|1000": 0.4949,
+  "6|0.01": 0.412,
+  "6|0.1": 0.4108,
+  "6|1": 0.4106,
+  "6|10": 0.4148,
+  "6|100": 0.4348,
+  "6|1000": 0.4837,
+  "8|0.01": 0.4126,
+  "8|0.1": 0.4119,
+  "8|1": 0.4111,
+  "8|10": 0.4141,
+  "8|100": 0.4317,
+  "8|1000": 0.48
+ },
+ "nested": {
+  "mean": 0.3838,
+  "sd": 0.0247,
+  "selected_cv": 0.384,
+  "choices": [
+   [
+    9,
+    897
+   ],
+   [
+    14,
+    680
+   ],
+   [
+    9,
+    843
+   ],
+   [
+    1,
+    876
+   ],
+   [
+    9,
+    895
+   ]
+  ],
+  "per_fold": [
+   0.4013,
+   0.3547,
+   0.36,
+   0.395,
+   0.4082
+  ]
+ },
+ "repeated": {
+  "OLS": {
+   "mean": 0.4489,
+   "sd": 0.024,
+   "diff": 0.0651,
+   "wins": 20
+  },
+  "Lasso": {
+   "mean": 0.4493,
+   "sd": 0.0238,
+   "diff": 0.0655,
+   "wins": 20
+  },
+  "GAM": {
+   "mean": 0.4103,
+   "sd": 0.0245,
+   "diff": 0.0266,
+   "wins": 20
+  },
+  "Random forest": {
+   "mean": 0.4025,
+   "sd": 0.0272,
+   "diff": 0.0187,
+   "wins": 19
+  },
+  "Gradient boosting": {
+   "mean": 0.3838,
+   "sd": 0.0227,
+   "diff": 0.0,
+   "wins": 0
+  },
+  "Gradient boosting (untuned)": {
+   "mean": 0.3941,
+   "sd": 0.0235,
+   "diff": 0.0103,
+   "wins": 20
+  }
+ },
+ "neigh_size": {
+  "Training listings in neighbourhood": [
+   "under 10",
+   "10 to 29",
+   "30 to 99",
+   "100 or more"
+  ],
+  "Validation listings": [
+   630,
+   1224,
+   2983,
+   12362
+  ],
+  "RMSE (log)": [
+   0.368,
+   0.395,
+   0.379,
+   0.386
+  ],
+  "Mean error (log)": [
+   0.017,
+   -0.017,
+   -0.008,
+   -0.0
+  ],
+  "MdAPE (%)": [
+   20.009,
+   19.844,
+   20.727,
+   21.054
+  ]
+ }
+}
