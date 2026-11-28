@@ -1,10 +1,10 @@
-# Running KDD_Checkpoint3.ipynb
+# Running KDD_Checkpoint3.ipynb and KDD_Checkpoint4.ipynb
 
 Tested with Python 3.12 on Linux. Any Python 3.11 or newer should work.
 
 ## 1. Files needed
 
-Put these in one folder (here called `project_nyc`):
+Put these in one folder (for example,'nyc-airbnb-prediction'):
 
 - `KDD_Checkpoint3.ipynb`
 - `listings.csv.gz` (Inside Airbnb NYC listings, June 2026)
